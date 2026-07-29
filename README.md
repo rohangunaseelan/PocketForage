@@ -1,4 +1,4 @@
-# Z3apps
+# PocketForage
 Apps made for the RG35xx Family
 
 Might work on other handhelds too, Output uses linux framebuffer so it is compatible with any linux installation.
@@ -6,10 +6,10 @@ The framework is robust and modular, and can be used to build further apps. Feel
 
 ## Installation/Updating The App
 
-1. Copy the [install-Z3apps.sh](https://github.com/Z3R0C1PH3R/Z3apps/releases/download/v0.2/install-Z3apps.sh) file into your Roms/APPS folder and run it from the APPS menu after making sure that you are on the latest firmware(tested on 240822), the **WIFI is connected**, the **correct time** is set in settings.
-3. After a few minutes your device would restart which means the install/update was successful, you may remove the install-Z3apps.sh file. If it doesnt restart and just exits then the install probably failed, check the log files.
+1. Copy the [install-PocketForage.sh](https://github.com/Z3R0C1PH3R/PocketForage/releases/download/v0.2/install-PocketForage.sh) file into your Roms/APPS folder and run it from the APPS menu after making sure that you are on the latest firmware(tested on 240822), the **WIFI is connected**, the **correct time** is set in settings.
+3. After a few minutes your device would restart which means the install/update was successful, you may remove the install-PocketForage.sh file. If it doesnt restart and just exits then the install probably failed, check the log files.
 
-NOTE: The app uses a default API Key, but it has a limited Quota so the app might not work then, To fix this, you can make your own YouTube API Key and place it in the Roms/APPS/Z3apps/youtube-api-v3.key file after step 1. Refer [Step By Step Guide to Generate a Key](https://github.com/Z3R0C1PH3R/Z3apps/wiki/Adding-your-own-API-Key).
+NOTE: The app uses a default API Key, but it has a limited Quota so the app might not work then, To fix this, you can make your own YouTube API Key and place it in the Roms/APPS/PocketForage/youtube-api-v3.key file after step 1. Refer [Step By Step Guide to Generate a Key](https://github.com/Z3R0C1PH3R/PocketForage/wiki/Adding-your-own-API-Key).
 
 ## Usage
 
